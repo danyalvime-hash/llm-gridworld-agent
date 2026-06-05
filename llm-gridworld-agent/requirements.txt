@@ -1,0 +1,3 @@
+# The harness and the mock agent rely on the Python standard library only.
+# The 'anthropic' SDK is required ONLY for the --agent llm mode.
+anthropic>=0.39.0

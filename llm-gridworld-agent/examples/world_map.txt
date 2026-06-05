@@ -1,0 +1,20 @@
+########
+#A.....#
+#.####.#
+#.#G.#.#
+#.#..#.#
+#.##D#.#
+#K.....#
+########
+
+Legend:
+  #  wall / obstacle        .  empty floor
+  A  agent start position   K  key
+  D  locked door            G  goal / exit
+
+The goal (G) sits inside a walled room whose only entrance is the door (D).
+The door cannot be opened without first collecting the key (K), so the task
+needs the full sequence: reach key -> pick_up -> reach door -> open_door ->
+pass through -> reach goal.
+
+Pass this file with:  python src/main.py --agent mock --map examples/world_map.txt
